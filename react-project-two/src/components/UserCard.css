@@ -1,0 +1,21 @@
+.userContainer{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 50px;
+}
+.userContainer  #userImg{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    margin-left: 40px;
+}
+
+.userContainer  #userName{
+    margin: 30px 30px 0px 30px;
+
+}
+
+.userContainer  #userDesc{
+    margin-left: 70px;
+}

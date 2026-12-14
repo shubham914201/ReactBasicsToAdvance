@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.B{
+  background-color:whitesmoke;  
+}
+
+.C{
+    width:300px;
+    min-height:300px;
+    /* margin-left: 35%; */
+    border: 1px solid black;
+    border-radius: 5px;
+
+}
+.C h3{
+    font-size:10px;
+}
+
+.D{
+    display: flex;
+    flex-wrap: wrap;
+    /* flex-direction: column; */
+    gap: 20px;
+    padding: 50px;
+}

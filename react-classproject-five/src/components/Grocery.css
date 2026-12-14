@@ -1,0 +1,14 @@
+.G1 img {
+    height: 200px;
+    width: 250px;
+    animation: walk 3s ease-in-out infinite alternate;
+}
+
+@keyframes walk {
+    from {
+        transform: translateX(-20px) rotateY(0deg);
+    }
+    to {
+        transform: translateX(20px) rotateY(180deg);
+    }
+}

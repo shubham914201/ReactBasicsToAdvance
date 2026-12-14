@@ -1,0 +1,153 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* Navbar */
+
+.navbar {
+  height: 65px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+  gap: 15px;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  color: red;
+  margin-right: auto;
+}
+
+.navbar input {
+  width: 350px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+}
+
+.navbar button {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: #eee;
+  cursor: pointer;
+}
+
+/* Main container */
+
+.main-container {
+  display: flex;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 200px;
+  min-height: calc(100vh - 65px);
+  background-color: white;
+  padding: 20px;
+}
+
+.sidebar h3 {
+  padding: 15px 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.sidebar h3:hover {
+  background-color: #eee;
+}
+
+.sidebar hr {
+  margin: 10px 0;
+}
+
+/* Video container */
+
+.video-container {
+  flex: 1;
+  padding: 25px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  align-content: start;
+}
+
+/* Video card */
+
+.video-card {
+  background-color: white;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.thumbnail {
+  height: 160px;
+  background-color: #ddd;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.video-card h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.video-card p {
+  font-size: 13px;
+  color: gray;
+  margin-top: 5px;
+}
+
+.video-card:hover {
+  transform: translateY(-3px);
+  transition: 0.2s;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .video-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    width: 110px;
+    padding: 10px;
+  }
+
+  .sidebar h3 {
+    font-size: 12px;
+  }
+
+  .video-container {
+    grid-template-columns: 1fr;
+    padding: 12px;
+  }
+
+  .navbar input {
+    width: 150px;
+  }
+}

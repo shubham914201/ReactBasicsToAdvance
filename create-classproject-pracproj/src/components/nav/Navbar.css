@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.A{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    border: 2px solid gray;
+}
+
+.B{
+    margin-top: 10px;
+}
+.c{
+    
+}

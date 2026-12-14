@@ -1,0 +1,17 @@
+.CN{
+   display: flex;
+   /* justify-content: space-around;  */
+   margin-left: 30%; 
+}
+.SN{
+    margin-top:25px;
+    margin-left: 25px;
+    
+}
+.SN .btn{
+    padding: 2px;
+}
+
+.SN .ip{
+    padding: 2px;
+}

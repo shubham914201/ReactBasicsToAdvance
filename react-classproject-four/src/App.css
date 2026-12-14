@@ -1,0 +1,13 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.A1{
+    height:fit-content;
+    width:fit-content;
+    display: flex;
+    align-items: center;
+    /* justify-content: space-center; */
+    flex-wrap: wrap;
+}

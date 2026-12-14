@@ -1,0 +1,31 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.A {
+    width: 100%;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    gap: 15px;
+    background-color: white;
+   
+}
+
+.A h1 {
+    font-size: 18px;
+    white-space: nowrap;
+     color: darkslategray;
+}
+
+.A input {
+    width: 250px;
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
